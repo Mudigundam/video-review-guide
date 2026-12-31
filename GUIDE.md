@@ -5,7 +5,7 @@ Last updated 31 December 2026. Take care of every point during the lineup.
 ## Reference shots (pastel)
 
 ### Ultra wide shot
-![Ultra wide shot](ref-ultra-wide-v3.jpg)
+![Ultra wide shot](https://mudigundam.github.io/video-review-guide/ref-ultra-wide-v3.jpg)
 
 - Head space: 32% of the frame height
 - Presenter scale, head to feet: 22.5% of the frame height
@@ -13,7 +13,7 @@ Last updated 31 December 2026. Take care of every point during the lineup.
 - Position: Exactly centred on the platform
 
 ### Wide shot
-![Wide shot](ref-wide-v3.jpg)
+![Wide shot](https://mudigundam.github.io/video-review-guide/ref-wide-v3.jpg)
 
 - Head space: 26% of the frame height
 - Presenter scale, head to feet: 44% of the frame height
@@ -21,14 +21,14 @@ Last updated 31 December 2026. Take care of every point during the lineup.
 - Position: Exactly centred on the platform
 
 ### Mid shot
-![Mid shot](ref-mid-v3.jpg)
+![Mid shot](https://mudigundam.github.io/video-review-guide/ref-mid-v3.jpg)
 
 - Head space: 9 to 10% of the frame height
 - Presenter scale: Hip up, cut by the bottom of the frame
 - Position: Centred
 
 ### Drop shadow
-![Drop shadow close-up](shadow-v3.jpg)
+![Drop shadow close-up](https://mudigundam.github.io/video-review-guide/shadow-v3.jpg)
 
 There is one drop shadow. Use the same one in ultra wide and wide shots. It is soft and faint, spreads to both sides at foot level and fades out. No dark blob under the shoes, and no missing shadow.
 - Layer: a copy of the presenter layer, placed below him and centred at his feet
