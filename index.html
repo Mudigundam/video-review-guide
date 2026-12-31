@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>Video review guide</title>
+<meta name="claude:search" content="The review rules to follow during the lineup of maths videos in After Effects, grouped by type of correction (template, content, presenter and avatar, VO sync, pictures and animation), with reference frames for presenter scale, shadow and colour, search, live box samples, fonts and measures, and a log of rule changes. Pastel lilac look. Also called a review guide, style guide or QC checklist.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Lato:wght@400;700;900&display=swap">
+<style>
+:root{--ink:#1b1140;--mute:#55497a;--bg:#fff;--lilac:#d9c8f5;--peach:#f7ded6;--line:#cfc3e6;--box:#4a22e0;--blue:#0a6cf0;--edge:#2fd9e8;--hl:#fde951}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);color-scheme:light;font:17px/1.5 Lato,Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+h1,h2,h3{font-family:"Baloo 2",Lato,sans-serif;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(26px,3vw,34px)}h3{font-size:20px}
+p{margin:.6em 0;max-width:66ch}a{color:#3a16b8}
+.hero{background:var(--lilac)}.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px;align-items:center}
+.hero svg{width:100%;height:auto;display:block;background:var(--peach)}
+.upd{font-weight:700}
+.bar{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff;padding:10px max(5vw,16px)}
+.bar .in{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:center}
+input[type=search]{width:100%;height:44px;font:16px Lato,Arial,sans-serif;border:0;border-radius:4px;padding:0 14px;background:#fff;color:var(--ink)}
+button{height:44px;padding:0 16px;font:700 16px Lato,Arial,sans-serif;border:0;border-radius:4px;background:var(--hl);color:var(--ink);cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}.bar :focus-visible{outline-color:var(--hl)}
+.scroll{overflow-x:auto;display:flex;gap:20px;margin-top:8px}.scroll a{flex:none;color:#fff;font-size:15px;text-decoration:none;padding:6px 0}.scroll a:hover{text-decoration:underline}
+#cats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+#cats a{background:var(--c);color:var(--ink);text-decoration:none;padding:20px 18px;min-height:84px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}#cats b{font:700 20px/1.12 "Baloo 2",Lato,sans-serif}#cats a:hover b{text-decoration:underline}
+.refs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:22px 0 36px}
+figure{margin:0}figure img{width:100%;height:auto;display:block}.refs figcaption{padding-top:12px}.refs ul{list-style:none;padding:0;margin:8px 0 0;font-size:16px}.refs li{margin:5px 0}
+.ref2 ul{list-style:none;padding:0;margin:8px 0 0;font-size:16px}.ref2 li{margin:4px 0}.ref2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.cat{margin-bottom:44px}.cat header{background:var(--c);padding:22px 26px}.cat header p{margin:.3em 0 0}
+.gs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 48px;padding:20px 26px 0}.g h3{padding-bottom:8px;border-bottom:2px solid var(--ink)}
+ul.r{list-style:none;margin:0;padding:0}
+.r li{border-bottom:1px solid var(--line);padding:12px 0}
+
+.r b{font-weight:900}.r li>span{display:block;color:var(--mute);font-size:16px}
+.new{display:inline!important;background:var(--hl);color:var(--ink)!important;font-size:13px!important;font-weight:700;padding:2px 7px;border-radius:3px;margin-left:8px;white-space:nowrap}
+.boxes{background:var(--peach)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 44px;margin-top:24px}
+.b{display:inline-block;color:#fff;border:3px solid var(--edge);border-radius:5px;font:900 24px/1.25 Lato,sans-serif;letter-spacing:.02em;padding:12px 20px;text-shadow:0 1px 3px rgba(0,0,0,.4)}
+.p{background:var(--box)}.s{background:var(--blue)}.def .p+.p{display:block;margin-top:-3px;font-weight:700;font-size:20px}
+.eq{font:700 34px/1 "Baloo 2",Lato,sans-serif;display:inline-flex;align-items:center;gap:22px;padding:14px 26px}
+.eq i{font-style:normal;display:grid;text-align:center}.eq i u{text-decoration:none;border-top:3px solid #fff;margin-top:2px;padding-top:6px}.eq em{font:400 38px/1 "Times New Roman",Times,serif}
+.grid p{font-size:16px;margin-bottom:0}.ch{display:inline-block}
+.go .ch{animation:pop .5s both}@keyframes pop{0%{transform:scale(0)}45%{transform:scale(1.18)}70%{transform:scale(.95)}100%{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.go .ch{animation:none}}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:14px 0 30px}th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 48px}
+.ok{background:var(--lilac)}.ok ul{columns:2;column-gap:48px;padding-left:20px;margin:18px 0 0}.ok li{break-inside:avoid;margin-bottom:10px}
+.sw{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.sw span{font-size:14px;width:92px}.sw span::before{content:"";display:block;height:44px;background:var(--c);border:1px solid var(--ink);margin-bottom:4px}
+dl{display:grid;grid-template-columns:130px minmax(0,1fr);gap:10px 20px;margin:18px 0 0}dt{font-weight:900}dd{margin:0}
+#none{padding:30px 0;font-size:18px}[hidden]{display:none!important}
+@media(max-width:760px){.hero .in,.gs,.grid,.two,.refs,.ref2{grid-template-columns:minmax(0,1fr)}#cats{grid-template-columns:repeat(2,minmax(0,1fr))}#cats a{min-height:76px;padding:14px 16px}.cat header,.gs{padding-left:16px;padding-right:16px}.ok ul{columns:1}dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:12px}
+.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.stack td::before{content:attr(data-l) ": ";font-weight:700}}
+</style></head><body>
+<header class="hero band"><div class="in"><div>
+<h1>Video review guide</h1>
+<p>Take care of all of this during the lineup. These are the same points the video is reviewed on, so anything missed here comes back as a review comment.</p>
+<p>The original video decides the content and its order. This guide decides position, spacing, boxes, fonts and highlights, even where the original does it differently.</p>
+<p class="upd">Last updated 31 December 2026. <a href="#updates">See what changed</a></p><button id="copy">Copy the full guide</button><p id="copied" role="status" style="font-size:15px"></p></div>
+<svg viewBox="0 0 960 540" role="img" aria-label="Mid shot layout: nothing above head level, the box at shirt centre with equal gaps above and below, and the strip below the inner title-safe line kept clear for subtitles">
+<path d="M0 330C160 250 280 300 420 270S760 220 960 300V540H0Z" fill="#c9b2ee"/>
+<circle cx="480" cy="190" r="215" fill="none" stroke="#fff" stroke-width="22" opacity=".7"/>
+<g transform="translate(0 8)"><path d="M300 540C300 340 340 262 430 236H530C620 262 660 340 660 540Z" fill="#2a2440"/>
+<path d="M430 236L480 280L530 236L516 214H444Z" fill="#453d63"/>
+<path d="M446 170H514V226Q480 262 446 226Z" fill="#a8714f"/><ellipse cx="480" cy="140" rx="56" ry="70" fill="#c08862"/>
+<path d="M422 138C410 62 446 52 482 52S552 66 538 138C528 104 508 98 480 98S434 104 422 138Z" fill="#17122b"/>
+</g>
+<g transform="translate(0 5)"><rect x="345" y="352" width="270" height="116" rx="7" fill="#4a22e0" stroke="#2fd9e8" stroke-width="5"/>
+<g fill="#fff" font-family="'Baloo 2',Lato,sans-serif" font-weight="700" font-size="42" text-anchor="middle"><text x="405" y="401">2</text><text x="405" y="456">6</text><text x="555" y="401">3</text><text x="555" y="456">6</text><text x="480" y="424" font-family="Times New Roman,serif" font-weight="400" font-size="48">+</text></g>
+<path d="M383 411H427M533 411H577" stroke="#fff" stroke-width="4"/>
+</g>
+<rect y="486" width="960" height="54" fill="#1b1140" opacity=".88"/>
+<path d="M48 27H912V513H48ZM96 54H864V486H96ZM480 27V42M480 498V513M48 270H63M897 270H912" fill="none" stroke="#fff" stroke-width="1.5"/>
+<path d="M0 62H960" stroke="#b3123f" stroke-width="3" stroke-dasharray="12 8"/>
+<path d="M480 290V353M480 477V540" stroke="#fde951" stroke-width="6"/><path d="M660 321H490M660 415H624M660 481H490" stroke="#1b1140" stroke-width="2"/>
+<g fill="#1b1140" font-family="Lato,Arial,sans-serif" font-weight="700" font-size="23"><text x="110" y="90" fill="#b3123f">Nothing above his head</text><text x="668" y="329">Equal gap</text><text x="668" y="423">Box at shirt centre</text><text x="668" y="476">Equal gap</text><text x="110" y="476">Inner title safe</text><text x="110" y="48" font-size="20">Outer title safe</text><text x="110" y="507" font-size="20" fill="#fff">Subtitles start here, keep clear</text></g>
+</svg></div></header>
+<div id="cats" role="navigation" aria-label="Correction types"></div>
+<nav class="bar" aria-label="Guide tools"><div class="in"><input id="q" type="search" placeholder="Search rules, e.g. ghost, padding" aria-label="Search rules"></div><div class="in" style="display:block"><div class="scroll" id="nav"></div></div></nav>
+<main><section class="band" id="shots"><div class="in"><h2>Reference shots (pastel template)</h2><p>Match the presenter to these frames in every shot: scale, position, drop shadow and CC. For CC, use the frames only to check that the shot looks the same. The CC itself comes from the separate CC file.</p>
+<div class="refs"><figure><img src="ref-ultra-wide-v3.jpg" width="1920" height="1080" alt="Presenter standing small at the centre of the platform in the pastel world"><figcaption><h3>Ultra wide shot</h3><ul><li><b>Head space:</b> 32% of the frame height</li><li><b>Presenter scale, head to feet:</b> 22.5% of the frame height</li><li><b>Feet:</b> 54% down from the top</li><li><b>Position:</b> Exactly centred on the platform</li></ul></figcaption></figure>
+<figure><img src="ref-wide-v3.jpg" width="1920" height="1080" alt="Presenter standing full length at the centre of the platform"><figcaption><h3>Wide shot</h3><ul><li><b>Head space:</b> 26% of the frame height</li><li><b>Presenter scale, head to feet:</b> 44% of the frame height</li><li><b>Feet:</b> 70% down from the top</li><li><b>Position:</b> Exactly centred on the platform</li></ul></figcaption></figure>
+<figure><img src="ref-mid-v3.jpg" width="1920" height="1080" alt="Presenter from the hip up, centred, background blurred"><figcaption><h3>Mid shot</h3><ul><li><b>Head space:</b> 9 to 10% of the frame height</li><li><b>Presenter scale:</b> Hip up, cut by the bottom of the frame</li><li><b>Position:</b> Centred</li></ul></figcaption></figure></div>
+<div class="ref2"><figure><img src="shadow-v3.jpg" width="1200" height="672" loading="lazy" alt="Close-up of the soft, faint shadow at his feet"></figure><div><h3>Drop shadow</h3><p>There is one drop shadow. Use the same one in ultra wide and wide shots. It is soft and faint, spreads to both sides at foot level and fades out. No dark blob under the shoes, and no missing shadow.</p><ul><li><b>Layer:</b> a copy of the presenter layer, placed below him and centred at his feet</li><li><b>Scale:</b> same width as the presenter, height squashed to 8% of his</li><li><b>Colour:</b> Color Overlay layer style, black, 100%</li><li><b>Layer opacity:</b> 30%</li><li><b>Fast Box Blur:</b> radius 20, iterations 41, horizontal and vertical</li><li><b>Edge:</b> Simple Choker 2.3, Channel Blur alpha 1</li></ul></div></div></div></section>
+<section class="band" style="padding-top:0"><div class="in" id="list"></div><div class="in" id="none" hidden>No rule matches that search. Try one word, such as box, hl or opacity.</div></section>
+<section class="boxes band" id="boxes"><div class="in"><h2>Which box to use (pastel template)</h2><div class="grid">
+<div><span class="b p eq"><i>2<u>6</u></i><em>+</em><i>3<u>6</u></i><em>=</em><i>5<u>6</u></i></span><p><b>Paragraph box.</b> For fractions, equations, free text and longer text. There is no separate equation box.</p></div>
+<div class="def"><span class="b p">Like fractions</span><span class="b p">Fractions with the same denominator.</span><p><b>Definition box.</b> The heading sits directly on the top left edge of the definition.</p></div>
+<div><span class="b s" id="demo">Adding Like Fractions</span><p><b>Single line text box.</b> For a heading, a keyword or one statement. <button id="play" style="margin-top:10px;display:block">Play the text animation</button></p></div>
+<div><span class="b s">Numerator</span><p><b>Label box.</b> Has a line to the item it names. Also for an extra value beside an equation, such as 4/3 = 1 1/3.</p></div>
+</div></div></section>
+<section class="band" id="values"><div class="in"><h2>Fonts and measures</h2>
+<table class="stack"><thead><tr><th>Text (pastel)</th><th>Font</th><th>Size</th><th>Tracking</th></tr></thead><tbody id="tf"></tbody></table>
+<div class="two"><div><h3>Maths symbols, every template</h3><table class="stack"><thead><tr><th>Symbol</th><th>Font</th></tr></thead><tbody id="ts"></tbody></table></div>
+<div><h3>Text effects (pastel)</h3><p><b>Text in boxes:</b> drop shadow 30%, inner shadow 63%, outer glow 54%, bevel size 3, and a 1 px dark blue stroke at 54%.</p><p><b>Free text:</b> drop shadow 30% at distance 3 with no blur, plus a bevel. Flat text means the effect is missing.</p><p><b>Colours in the template:</b></p><div class="sw" id="sw"></div></div></div>
+<h3>Head space, top of frame to top of hair, as % of frame height</h3><table class="stack"><thead><tr><th>Template</th><th>Ultra wide</th><th>Wide</th><th>Mid long</th><th>Mid</th></tr></thead><tbody id="th"></tbody></table>
+<p>For head space, a difference of 1 to 2% is fine.</p>
+<p><b>Other templates.</b> The box, text and animation settings here come from the pastel After Effects template only. For green, blue, geometry and data science, use that template's own file. The timing, spacing and highlight rules apply to all of them.</p></div></section>
+<section class="ok band" id="fine"><div class="in"><h2>These are fine, no need to fix</h2><ul id="ok"></ul></div></section>
+<section class="band" id="updates"><div class="in"><h2>Rule changes</h2><dl id="log"></dl></div></section></main>
+<script>{
+// To update: edit the arrays below. [id, rule, detail, isNew]
+const S=[
+['template','Template correction','Boxes, fonts, spacing and shots must match the template.','#c6aef0',[
+['Boxes and text',[
+['s1','Identify the template of every scene','One file can mix pastel, green and others. Never carry one template\'s fonts or boxes into another.'],
+['b1','Put fractions, equations and free text in the paragraph box','There is no separate equation box. Numbers and fractions use the free text font and effects: Baloo 2 Bold with bevel and drop shadow. Keep one size inside a box.',1],
+['b2','Set the box base to 90% opacity','',1],
+['b3','Bring a term with its meaning as a definition box','The heading sits on the top left of the definition, not in its own centred box.',1],
+['b4','Use the template\'s font and size, with text scale at 100%','Include the bevel and drop shadow.',1],
+['b5','No faux bold on + − × ÷ or =','In every template.',1],
+['b6','Use small arrows only on boxes about half the frame wide or more','Never on a question box. Place them slightly above the centre of the outer stroke.',1],
+['b7','Bring text in letter by letter, as in the template','The whole line must not fade or scale up together. Definition text comes in quickly at 40%, then fills to 100% from left to right.',1],
+['b10','Keep normal text white','Yellow is only for highlights. On a yellow box, text is black.']]],
+['Position and spacing',[
+['l1','Keep the main box at shirt centre','Gap from collar to box = gap from box to frame bottom. Two boxes together count as one group.'],
+['l2','Nothing goes above his head level','Move the whole group down.',1],
+['l3','Equal padding on all four sides of every box','The box resizes when its content changes.'],
+['l4','Equal space before and after =','The same for + − ×.'],
+['l5','Centre the numerator over the denominator','The fraction line extends equally on both sides.'],
+['l6','Keep = and other fixed symbols still when numbers change'],
+['l7','Never cover his face'],
+['l8','Keep everything below the inner title safe clear for subtitles','The subtitle area starts right at the bottom line of the inner title safe.'],
+['l9','Use the free space','If small objects have room around them, make them bigger, even double.',1]]],
+['Shots',[
+['p1','Match presenter scale, CC and drop shadow to the reference shots on this page','Check all three separately in every ultra wide and wide shot. The shadow is soft and faint, not a dark blob under the shoes.',1],
+['p2','Stand him mid centre by default','In wide shots he is exactly in the centre of the platform and stays until the scene ends.']]]]],
+['content','Content correction','What is said and shown must match the original video.','#ffe9a8',[
+['Match the original',[
+['w6','Nothing from the original is missing','Title reveals, 2D animations and full-screen scenes. No footage of the original presenter may show.'],
+['w7','Names, wording and units match the new VO','The maths stays the same.'],
+['s2','Keep the original video open beside you','Match its content, order, wording, line breaks, numbers and units. Where the new VO says something different, follow the VO.'],
+['m2','Keep every full-screen transition from the original'],
+['s3','Use British and Indian spelling','Factorise, colour, centre, even if the original has the American spelling.']]],
+['Numbers and fractions',[
+['b8','Numbers inside a question or answer use the same font as its letters','Single space around them. No space inside a mixed number.'],
+['b9','Stack fractions','One over five, never 1/5 with a slash.']]],
+['Voiceover',[
+['w8','Only the new VO is heard','The original narration is muted.'],
+['s4','Check the VO for repeated words, long pauses and stray sounds','Cut them out.']]]]],
+['presenter','Presenter and avatar generation','Decide first: a new clip, or a fix in the project file.','#f7ccd2',[
+['Regenerate the clip',[
+['p4','Never let him look at the wrong side','Regenerate the clip. It is fine if he does not look at the object at all.',1],
+['p5','Regenerate when there are two or more cuts within a few seconds','Even if each dissolve is smooth.',1],
+['p7','Regenerate if his hand hangs down out of frame, or he turns for no reason','',1],
+['p12','Regenerate if the lip-sync or a spoken word is wrong',''],
+['p8','No freeze frames','He must keep moving until the last frame.']]],
+['Fix in the project file',[
+['p6','Match posture and eye line before and after a cut','If he looks down before the cut, he cannot be looking straight after it. Match position and colour too.',1],
+['p3','Keep his hands and arms in front of side pictures and boards'],
+['p9','If he looks down at a graphic, it must already be there'],
+['p10','Check the keying on arms and sleeves','No straight cut edges, halos or missing hands.',1]]]]],
+['sync','VO sync correction','Every item follows the exact word in the new voiceover.','#bfe6f2',[
+['Bring and remove',[
+['w1','Animations keep their original speed','Entrances, exits, transitions and highlights. Only the holds between them change to fit the new VO.'],
+['t1','Bring each item only when the VO says it','Start its entrance as he begins the words that name it. In "bottom by four, top by four", the lower × 4 comes on "bottom by four" and the upper × 4 on "top by four".'],
+['t7','Text can pause after a full word, never inside a word','',1],
+['t8','Remove a graphic when the VO moves on','Remove the question once its numbers have moved to the equation.']]],
+['Highlights',[
+['t2','Highlight only what is being said','If he names only the tops, highlight only the numerators. If he names the whole fraction, use the next rule.'],
+['t3','When he names a whole fraction, highlight its line too','Numerator, denominator and line together.'],
+['t4','Remove a highlight once it is said','It can go off as the next one comes on.'],
+['t5','No accent highlight on headings or lines of text','No white line running around the box.',1],
+['t6','Make highlights on pictures clearly visible','A pale tint on a cake is not enough.',1]]],
+['Opacity and ghosting',[
+['g1','Dim what is not being discussed','Dim its + or − too, and its finished result box below. Use one low opacity value throughout. When he goes to the other fraction in the same step, swap the dimming.',1],
+['g2','Return everything to full opacity only when the step is finished','For example, when he says "so now what do I have?", not between the two fractions.',1],
+['g3','Ghost numbers from where they are to the equation','A copy moves at full opacity from the old place to the new one, as he says the number. The first one stays until the copy lands. Match the path and speed in the original. Do the same from the working to the answer.'],
+['g4','Remove the lower boxes as soon as the ghost lands','Do not leave them for a second or two.',1],
+['g5','Keep two fractions in separate boxes until the + comes','Then join them into one box.',1],
+['g6','Keep pictures at full opacity']]]]],
+['visuals','Pictures and animation','Images, cakes, number lines and transitions.','#c5edd3',[
+['Pictures',[
+['l10','Keep side pictures small and behind him','A cluttered frame means they are too big. No dot grid over the picture.',1],
+['p11','Keep hair blackish on every character','No red or blonde hair.'],
+['o4','Slide tables and props up into place','Do not fade them in.',1]]],
+['Cutting',[
+['o1','Show no cut lines before the cut'],
+['o2','Add a spark or flash with each cut'],
+['o3','Move the piece away only after he finishes saying it']]],
+['Number lines',[
+['o5','Make number lines wide and centred','64 to 80% of the frame width. A 0 to 1 line takes 45 to 55%. Use big numbers.'],
+['o6','Box the number on the line as it is spoken','Use a small outline box, different from the yellow highlight.'],
+['o7','Bring fractions under the line one by one with the VO']]],
+['Transitions',[
+['m1','Clear all graphics before the shot changes','Not on the cut.',1],
+['m3','Swap items together','The old one leaves as the new one arrives, with no empty gap.'],
+['m4','Use a fade or cross dissolve, not a hard pop','Boxes and text use the template animation, and tables slide up.'],
+['m5','Nothing gets stuck','Look for a line, dash or box left behind.']]]]],
+['final','Final check before the render','Check the whole video once for each line.','#e6e1ef',[
+['',[
+['f1','VO against highlights','Every highlight, word by word.'],
+['f2','Position, padding and spacing','Measure the gaps, do not judge by eye.'],
+['f3','Presenter','Lip-sync, eyes, hands and every cut.'],
+['f4','First and last frame of every scene','Look for black gaps, flicker, jumps and items that vanish.'],
+['f5','Every earlier review comment is fixed','Apply each "global" comment everywhere, not only at the marked time.']]]]]];
+const OK=['The presenter not looking at the object he is talking about.','A highlight that goes off a fraction of a second late.','Boxes overlapping his body, as long as his face is clear.','A box close to his face when several boxes are stacked and the face is not covered.','Graphics crossing the left, right or top title-safe lines, apart from head level.','Overlaps that last only during a transition.','A heading that comes when the topic is first named.','An accent highlight on a whole equation once its last part has appeared.','Presenter scale that matches the reference shot.','Red on a wrong value. Red means "this is wrong".'];
+const LOG=[['31 Dec 2026','Changed: pastel wide shot. The presenter is now 44% of the frame height, with 26% head space. It was 49% and 22%.'],['31 Dec 2026','Ultra wide, wide, mid and drop shadow pictures now come from the project file at full size. Added the drop shadow settings.'],['31 Dec 2026','Reference shots are now in one line. CC values removed, as CC comes from a separate file. One drop shadow for ultra wide and wide.'],['31 Dec 2026','Corrected: the colours of the reference frames.'],['31 Dec 2026','Added: ultra wide, wide and mid reference frames, with presenter scale and drop shadow. The slides link is removed, as everything is now on this page.'],['31 Dec 2026','Removed the tick boxes. The page is now a plain list of rules.'],['31 Dec 2026','Picture now shows the After Effects title-safe lines. The subtitle area starts right at the bottom of the inner one.'],['31 Dec 2026','This page is now only the review guide. Added: animation speed, nothing missing from the original, wording that matches the new VO, and only the new VO heard.'],['31 Dec 2026','Made clearer: ghosting, dimming between two fractions, and which word brings an item.'],['31 Dec 2026','First version of this page. Rules marked "New" came from the latest review.'],['31 Dec 2026','Changed: no faux bold on + − × ÷ or =, in every template. The earlier rule asked for faux bold.'],['31 Dec 2026','Clarified: fractions, equations and free text use the paragraph box itself.'],['31 Dec 2026','Clarified: he may look away from an object, but never at the wrong side.']];
+const T={tf:[['Heading and single line text','Lato Black','60 px','20'],['Label','Lato Black','60 px','0'],['Definition and paragraph text','Lato Bold','50 px','20'],['Free text, words','Baloo 2 Bold','100 px','0'],['Free text, numbers','Baloo 2 Bold','50 or 75 px','100']],
+ts:[['+ − × ÷','Times New Roman, no faux bold'],['= ≠ ≤ ≥, brackets, set symbols','Mathematical Pi LT Std'],['Variables: x, a, b','Bodoni MT Italic'],['α β Σ','Times New Roman'],['∅ ± ∞','Cambria Math']],
+th:[['Pastel','32%','26%','10%','9 to 10%'],['Green studio','39 to 41%','16 to 18%','10%','10%'],['Blue studio','40%','14 to 16%','10%','10%'],['Geometry (grey)','Not in the guide','23%','10%','10%'],['Data science','28%','16%','6%','6%']]};
+const $=i=>document.getElementById(i);
+const row=([i,a,b,n])=>`<li><b>${a}</b>${n?'<span class="new">New</span>':''}${b?`<span>${b}</span>`:''}</li>`;
+$('list').innerHTML=S.map(([id,h,d,c,g])=>`<section class="cat" id="${id}" style="--c:${c}"><header><h2>${h}</h2><p>${d}</p></header><div class="gs">${g.map(([n,r])=>`<div class="g">${n?`<h3>${n}</h3>`:''}<ul class="r">${r.map(row).join('')}</ul></div>`).join('')}</div></section>`).join('');
+$('cats').innerHTML=S.map(([id,h,d,c,g])=>`<a href="#${id}" style="--c:${c}"><b>${h}</b></a>`).join('');
+$('nav').innerHTML=[['shots','Reference shots'],['template','Template'],['content','Content'],['presenter','Presenter and avatar'],['sync','VO sync'],['visuals','Pictures and animation'],['final','Final check'],['boxes','Boxes'],['values','Fonts and measures'],['fine','No need to fix'],['updates','Rule changes']].map(([i,h])=>`<a href="#${i}">${h}</a>`).join('');
+for(const k in T){const h=[...$(k).closest('table').querySelectorAll('th')].map(x=>x.textContent);$(k).innerHTML=T[k].map(r=>`<tr>${r.map((c,i)=>`<td data-l="${h[i]}">${c}</td>`).join('')}</tr>`).join('')}
+$('sw').innerHTML=['#FDE951','#57FD84','#3D3D3D','#5F4AD0','#FD4C73','#FFFFFF','#862D69'].map(c=>`<span style="--c:${c}">${c}</span>`).join('');
+$('ok').innerHTML=OK.map(x=>`<li>${x}</li>`).join('');$('log').innerHTML=LOG.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('');
+$('q').oninput=()=>{const w=$('q').value.toLowerCase().trim().replace(/\bhl\b/g,'highlight').split(/\s+/);let any=0;document.querySelectorAll('.g').forEach(s=>{let v=0;s.querySelectorAll('li').forEach(l=>{const t=l.textContent.toLowerCase(),m=w.every(x=>t.includes(x));l.hidden=!m;v+=m});s.hidden=!v;any+=v});document.querySelectorAll('.cat').forEach(c=>c.hidden=!c.querySelector('.g:not([hidden])'));$('none').hidden=!!any};
+const D=$('demo'),tx=D.textContent;D.setAttribute('aria-label',tx);D.innerHTML=[...tx].map((c,i)=>c===' '?' ':`<span class="ch" aria-hidden="true" style="animation-delay:${i*.03}s">${c}</span>`).join('');
+const plain=()=>{return ['VIDEO REVIEW GUIDE. Last updated 31 December 2026. Take care of every point during the lineup.','## Reference shots (pastel)\nThe frames are pictures on the page: https://claude.ai/artifact/RhrFB8QLnod1e3KzzsNg2X\n'+[...document.querySelectorAll('.refs figure')].map(f=>f.querySelector('h3').textContent+'\n'+[...f.querySelectorAll('li')].map(l=>'- '+l.textContent.trim()).join('\n')).join('\n')+'\n'+'Drop shadow: '+[...document.querySelectorAll('.ref2 p')].map(e=>e.textContent).join(' ')+[...document.querySelectorAll('.ref2 li')].map(e=>'\n- '+e.textContent).join('')+'\nCC: the frames are only to check that the shot looks the same. The CC itself comes from the separate CC file.',...S.map(([,h,d,,g])=>`## ${h}\n${d}\n`+g.map(([n,r])=>(n?`\n### ${n}\n`:'')+r.map(([i,a,b])=>`- ${a}.${b?' '+b:''}`).join('\n')).join('\n')),
+'## Boxes (pastel)\n- Paragraph box, purple: fractions, equations, free text and longer text.\n- Definition box, purple: heading box directly on the top left edge of the definition box. The definition text shows at 40% first, then fills to 100% from left to right.\n- Single line text box, bright blue: a heading, a keyword or one statement.\n- Label box, bright blue: a line to the item it names, or an extra value beside an equation.\n- Text comes in letter by letter, each letter from 0 to 100% scale with a small bounce: 0.03 s apart in headings, 0.004 s in body text.',
+'## Fonts and measures\n'+[['Text (font, size, tracking)','tf'],['Maths symbols','ts'],['Head space: ultra wide, wide, mid long, mid','th']].map(([h,k])=>h+'\n'+T[k].map(r=>'- '+r[0]+': '+r.slice(1).join(', ')).join('\n')).join('\n\n')+'\n\n'+[...document.querySelectorAll('#values p')].map(e=>e.textContent).filter(x=>!x.startsWith('Colours')).join('\n'),'## These are fine, do not change them\n'+OK.map(o=>'- '+o).join('\n')].join('\n\n')};window.guideText=plain;
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(plain());$('copied').textContent='Copied.'}catch(e){$('copied').textContent='Copying was blocked by the browser.'}};
+$('play').onclick=()=>{D.classList.remove('go');void D.offsetWidth;D.classList.add('go')};
+}</script></body></html>
