@@ -4,11 +4,11 @@ Last updated 31 December 2026. Take care of every point during the lineup.
 
 The original video decides the content and its order. This guide decides position, spacing, boxes, fonts and highlights, even where the original does it differently.
 
-Part 1 applies to every video. Parts 2 and 3 apply only to scenes in that template.
+The general rules apply to every video. Each template part applies only to scenes in that template.
 
-# Part 1: General rules (every template)
+# General rules (every template)
 
-Layout: the box sits at shirt centre with equal gaps above and below, nothing goes above his head level, and the area below the inner title safe stays clear for subtitles.
+Layout: the box sits at shirt centre with equal gaps above and below (top of the collar to the box = the box to the frame bottom), nothing goes above his head level, and the area below the inner title safe stays clear for subtitles.
 
 ## Matching the template
 The rule is the same everywhere. The exact font, size, colour and box come from that template's part.
@@ -31,7 +31,7 @@ The rule is the same everywhere. The exact font, size, colour and box come from 
 Measure the gaps, do not judge by eye.
 
 ### In the frame
-- Keep the main box at shirt centre. Gap from collar to box = gap from box to frame bottom. Two boxes together count as one group.
+- Keep the main box at shirt centre. Measure from the top of the collar, where it meets the shoulder. That gap to the box = the gap from the box to the frame bottom. Two boxes together count as one group.
 - Nothing goes above his head level. Move the whole group down.
 - Never cover his face.
 - Keep everything below the inner title safe clear for subtitles. The subtitle area starts right at the bottom line of the inner title safe.
@@ -147,7 +147,7 @@ Check the whole video once for each line.
 - Presenter scale that matches the reference shot.
 - Red on a wrong value. Red means "this is wrong".
 
-# Part 2: Pastel template
+# Pastel template
 
 Pastel sky, lilac hills and a round platform. Purple and bright blue boxes. Use this part together with the general rules.
 
@@ -220,7 +220,7 @@ Free text: drop shadow 30% at distance 3 with no blur, plus a bevel. Flat text m
 
 Colours: #FDE951, #57FD84, #3D3D3D, #5F4AD0, #FD4C73, #FFFFFF, #862D69
 
-# Part 3: Green template
+# Green template
 
 Green studio with pi, phi and gold numbers. Cream and dark boxes with gold frames. Use this part together with the general rules.
 
@@ -325,6 +325,32 @@ Text in boxes: drop shadow 30%, distance 1, size 1. Definition and full screen t
 Free text: drop shadow 30% with no blur, distance 5 (3 on the 50 px numbers), plus a bevel of size 3 to 4.
 
 Colours: #FFE72E, #FE98FF, #00DBFE, #FF8259, #59FF88, #FFFFFF
+
+# Triangle World Wacom template
+
+Purple studio with coral details, a triangle desk and a big screen. Use this part together with the general rules.
+
+## Reference shots (triangle)
+These are the CC reference and the presenter scale and position reference. Match all three to the screenshots. The thin lines are the title-safe guides, not part of the design.
+
+### Ultra wide shot
+![Ultra wide shot, triangle](https://mudigundam.github.io/video-review-guide/ref-triangle-ultra-wide.jpg)
+
+- Position: behind the desk, on the left of the big screen
+
+### Wide shot
+![Wide shot, triangle](https://mudigundam.github.io/video-review-guide/ref-triangle-wide.jpg)
+
+- Position: behind the desk on the left, with the big screen on the right
+
+### Mid shot
+![Mid shot, triangle](https://mudigundam.github.io/video-review-guide/ref-triangle-mid.jpg)
+
+- Presenter: cut by the desk
+- Position: centred behind the desk
+
+## Still to come
+The rules, boxes, fonts and colours for this template will be added later. Until then, follow the general rules and the template's own After Effects file.
 
 # Other templates
 Blue studio, geometry and data science are not in this guide yet. Follow the general rules and that template's own After Effects file.
