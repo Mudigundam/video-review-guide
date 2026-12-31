@@ -161,11 +161,16 @@ Check the whole video once for each line.
 - Every earlier review comment is fixed. Apply each "global" comment everywhere, not only at the marked time.
 
 ## Boxes (pastel)
-- Paragraph box, purple: fractions, equations, free text and longer text.
+- Paragraph box, purple: fractions, equations, free text and longer text. Heading centred on the top edge, with small arrows on both sides only if the box is about half the frame wide or more.
 - Definition box, purple: heading box directly on the top left edge of the definition box. The definition text shows at 40% first, then fills to 100% from left to right.
 - Single line text box, bright blue: a heading, a keyword or one statement.
-- Label box, bright blue: a line to the item it names, or an extra value beside an equation.
+- Label box, bright blue: the call-out box. A small circle on the object, a line, then the box with the name. Also for an extra value beside an equation.
 - Text comes in letter by letter, each letter from 0 to 100% scale with a small bounce: 0.03 s apart in headings, 0.004 s in body text.
+
+![Paragraph box](https://mudigundam.github.io/video-review-guide/box-paragraph.png)
+![Definition box](https://mudigundam.github.io/video-review-guide/box-definition.png)
+![Single line text box](https://mudigundam.github.io/video-review-guide/box-single.png)
+![Label box (call-out)](https://mudigundam.github.io/video-review-guide/box-label.png)
 
 ## Fonts and measures
 
