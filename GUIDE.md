@@ -2,76 +2,48 @@
 
 Last updated 31 December 2026. Take care of every point during the lineup.
 
-## Reference shots (pastel)
+The original video decides the content and its order. This guide decides position, spacing, boxes, fonts and highlights, even where the original does it differently.
 
-### Ultra wide shot
-![Ultra wide shot](https://mudigundam.github.io/video-review-guide/ref-ultra-wide-v3.jpg)
+Part 1 applies to every video. Parts 2 and 3 apply only to scenes in that template.
 
-- Head space: 32% of the frame height
-- Presenter scale, head to feet: 22.5% of the frame height
-- Feet: 54% down from the top
-- Position: Exactly centred on the platform
+# Part 1: General rules (every template)
 
-### Wide shot
-![Wide shot](https://mudigundam.github.io/video-review-guide/ref-wide-v3.jpg)
+Layout: the box sits at shirt centre with equal gaps above and below, nothing goes above his head level, and the area below the inner title safe stays clear for subtitles.
 
-- Head space: 26% of the frame height
-- Presenter scale, head to feet: 44% of the frame height
-- Feet: 70% down from the top
-- Position: Exactly centred on the platform
-
-### Mid shot
-![Mid shot](https://mudigundam.github.io/video-review-guide/ref-mid-v3.jpg)
-
-- Head space: 9 to 10% of the frame height
-- Presenter scale: Hip up, cut by the bottom of the frame
-- Position: Centred
-
-### Drop shadow
-![Drop shadow close-up](https://mudigundam.github.io/video-review-guide/shadow-v3.jpg)
-
-There is one drop shadow. Use the same one in ultra wide and wide shots. It is soft and faint, spreads to both sides at foot level and fades out. No dark blob under the shoes, and no missing shadow.
-- Layer: a copy of the presenter layer, placed below him and centred at his feet
-- Scale: same width as the presenter, height squashed to 8% of his
-- Colour: Color Overlay layer style, black, 100%
-- Layer opacity: 30%
-- Fast Box Blur: radius 20, iterations 41, horizontal and vertical
-- Edge: Simple Choker 2.3, Channel Blur alpha 1
-
-### CC
-The frames are only to check that the shot looks the same. The CC itself comes from the separate CC file.
-
-## Template correction
-Boxes, fonts, spacing and shots must match the template.
+## Matching the template
+The rule is the same everywhere. The exact font, size, colour and box come from that template's part.
 
 ### Boxes and text
-- Identify the template of every scene. One file can mix pastel, green and others. Never carry one template's fonts or boxes into another.
-- Put fractions, equations and free text in the paragraph box. There is no separate equation box. Numbers and fractions use the free text font and effects: Baloo 2 Bold with bevel and drop shadow. Question and answer boxes are different, see the next rule. Keep one size inside a box.
-- In a question or answer box, numbers use the same font as the letters. Lato in the pastel template, not Baloo 2. Single space around the numbers. No space inside a mixed number.
-- Set the box base to 90% opacity.
+- Identify the template of every scene first. One file can mix pastel, green and others. Never carry one template's fonts, boxes or colours into another.
+- Use the template's own boxes. Fractions, equations and free text go in the paragraph box. There is no separate equation box. Keep one size inside a box.
 - Bring a term with its meaning as a definition box. The heading sits on the top left of the definition, not in its own centred box.
+- Label an object with the label box. It is the call-out box: a small marker on the object, a line, then the box with the name.
 - Use the template's font and size, with text scale at 100%. Include the bevel and drop shadow.
-- No faux bold on + − × ÷ or =. In every template.
-- Use small arrows only on boxes about half the frame wide or more. Never on a question box. Place them slightly above the centre of the outer stroke.
-- Bring text in letter by letter, as in the template. The whole line must not fade or scale up together. Definition text comes in quickly at 40%, then fills to 100% from left to right.
-- Keep normal text white. Yellow is only for highlights. On a yellow box, text is black.
+- In a question or answer box, numbers use the same font as the letters. Single space around the numbers. No space inside a mixed number.
+- No faux bold on + − × ÷ or =.
+- Bring text in letter by letter, as in the template. The whole line must not fade or scale up together. Definition text shows faintly first, then fills from left to right.
 
-### Position and spacing
+### Presenter in the shot
+- Match presenter scale, CC and drop shadow to the reference shots. Check all three separately in every ultra wide and wide shot. The shadow is soft and faint, not a dark blob under the shoes.
+- Stand him mid centre by default. In wide shots he is exactly in the centre of the platform and stays until the scene ends.
+
+## Position and spacing
+Measure the gaps, do not judge by eye.
+
+### In the frame
 - Keep the main box at shirt centre. Gap from collar to box = gap from box to frame bottom. Two boxes together count as one group.
 - Nothing goes above his head level. Move the whole group down.
-- Equal padding on all four sides of every box. The box resizes when its content changes.
-- Equal space before and after =. The same for + − ×.
-- Centre the numerator over the denominator. The fraction line extends equally on both sides.
-- Keep = and other fixed symbols still when numbers change.
 - Never cover his face.
 - Keep everything below the inner title safe clear for subtitles. The subtitle area starts right at the bottom line of the inner title safe.
 - Use the free space. If small objects have room around them, make them bigger, even double.
 
-### Shots
-- Match presenter scale, CC and drop shadow to the reference shots on this page. Check all three separately in every ultra wide and wide shot. The shadow is soft and faint, not a dark blob under the shoes.
-- Stand him mid centre by default. In wide shots he is exactly in the centre of the platform and stays until the scene ends.
+### Inside a box
+- Equal padding on all four sides of every box. The box resizes when its content changes.
+- Equal space before and after =. The same for + − ×.
+- Centre the numerator over the denominator. The fraction line extends equally on both sides.
+- Keep = and other fixed symbols still when numbers change.
 
-## Content correction
+## Content
 What is said and shown must match the original video.
 
 ### Match the original
@@ -79,16 +51,14 @@ What is said and shown must match the original video.
 - Names, wording and units match the new VO. The maths stays the same.
 - Keep the original video open beside you. Match its content, order, wording, line breaks, numbers and units. Where the new VO says something different, follow the VO.
 - Keep every full-screen transition from the original.
+
+### Language, fractions and voiceover
 - Use British and Indian spelling. Factorise, colour, centre, even if the original has the American spelling.
-
-### Numbers and fractions
 - Stack fractions. One over five, never 1/5 with a slash.
-
-### Voiceover
 - Only the new VO is heard. The original narration is muted.
 - Check the VO for repeated words, long pauses and stray sounds. Cut them out.
 
-## Presenter and avatar generation
+## Presenter and avatar
 Decide first: a new clip, or a fix in the project file.
 
 ### Regenerate the clip
@@ -104,7 +74,7 @@ Decide first: a new clip, or a fix in the project file.
 - If he looks down at a graphic, it must already be there.
 - Check the keying on arms and sleeves. No straight cut edges, halos or missing hands.
 
-## VO sync correction
+## VO sync
 Every item follows the exact word in the new voiceover.
 
 ### Bring and remove
@@ -131,19 +101,17 @@ Every item follows the exact word in the new voiceover.
 ## Pictures and animation
 Images, cakes, number lines and transitions.
 
-### Pictures
+### Pictures and cutting
 - Keep side pictures small and behind him. A cluttered frame means they are too big. No dot grid over the picture.
 - Keep hair blackish on every character. No red or blonde hair.
 - Slide tables and props up into place. Do not fade them in.
-
-### Cutting
 - Show no cut lines before the cut.
 - Add a spark or flash with each cut.
 - Move the piece away only after he finishes saying it.
 
 ### Number lines
 - Make number lines wide and centred. 64 to 80% of the frame width. A 0 to 1 line takes 45 to 55%. Use big numbers.
-- Box the number on the line as it is spoken. Use a small outline box, different from the yellow highlight.
+- Box the number on the line as it is spoken. Use a small outline box, different from the text highlight.
 - Bring fractions under the line one by one with the VO.
 
 ### Transitions
@@ -155,52 +123,17 @@ Images, cakes, number lines and transitions.
 ## Final check before the render
 Check the whole video once for each line.
 - VO against highlights. Every highlight, word by word.
-- Position, padding and spacing. Measure the gaps, do not judge by eye.
+- Position, padding and spacing. Every box, in every scene.
 - Presenter. Lip-sync, eyes, hands and every cut.
 - First and last frame of every scene. Look for black gaps, flicker, jumps and items that vanish.
 - Every earlier review comment is fixed. Apply each "global" comment everywhere, not only at the marked time.
 
-## Boxes (pastel)
-- Paragraph box, purple: fractions, equations, free text and longer text. Heading centred on the top edge, with small arrows on both sides only if the box is about half the frame wide or more.
-- Definition box, purple: heading box directly on the top left edge of the definition box. The definition text shows at 40% first, then fills to 100% from left to right.
-- Single line text box, bright blue: a heading, a keyword or one statement.
-- Label box, bright blue: the call-out box. A small circle on the object, a line, then the box with the name. Also for an extra value beside an equation.
-- Text comes in letter by letter, each letter from 0 to 100% scale with a small bounce: 0.03 s apart in headings, 0.004 s in body text.
-
-![Paragraph box](https://mudigundam.github.io/video-review-guide/box-paragraph.png)
-![Definition box](https://mudigundam.github.io/video-review-guide/box-definition.png)
-![Single line text box](https://mudigundam.github.io/video-review-guide/box-single.png)
-![Label box (call-out)](https://mudigundam.github.io/video-review-guide/box-label.png)
-
-## Fonts and measures
-
-### Text (font, size, tracking)
-- Heading and single line text: Lato Black, 60 px, 20
-- Label: Lato Black, 60 px, 0
-- Definition and paragraph text: Lato Bold, 50 px, 20
-- Free text, words: Baloo 2 Bold, 100 px, 0
-- Free text, numbers: Baloo 2 Bold, 50 or 75 px, 100
-
-
-### Maths symbols
+## Maths symbols
 - + − × ÷: Times New Roman, no faux bold
 - = ≠ ≤ ≥, brackets, set symbols: Mathematical Pi LT Std
 - Variables: x, a, b: Bodoni MT Italic
 - α β Σ: Times New Roman
 - ∅ ± ∞: Cambria Math
-
-
-### Head space: ultra wide, wide, mid long, mid
-- Pastel: 32%, 26%, 10%, 9 to 10%
-- Green studio: 39 to 41%, 16 to 18%, 10%, 10%
-- Blue studio: 40%, 14 to 16%, 10%, 10%
-- Geometry (grey): Not in the guide, 23%, 10%, 10%
-- Data science: 28%, 16%, 6%, 6%
-
-Text in boxes: drop shadow 30%, inner shadow 63%, outer glow 54%, bevel size 3, and a 1 px dark blue stroke at 54%.
-Free text: drop shadow 30% at distance 3 with no blur, plus a bevel. Flat text means the effect is missing.
-For head space, a difference of 1 to 2% is fine.
-Other templates. The box, text and animation settings here come from the pastel After Effects template only. For green, blue, geometry and data science, use that template's own file. The timing, spacing and highlight rules apply to all of them.
 
 ## These are fine, do not change them
 - The presenter not looking at the object he is talking about.
@@ -213,3 +146,206 @@ Other templates. The box, text and animation settings here come from the pastel 
 - An accent highlight on a whole equation once its last part has appeared.
 - Presenter scale that matches the reference shot.
 - Red on a wrong value. Red means "this is wrong".
+
+# Part 2: Pastel template
+
+Pastel sky, lilac hills and a round platform. Purple and bright blue boxes. Use this part together with the general rules.
+
+## Reference shots (pastel)
+Use the frames to check that the shot looks the same. The CC itself comes from the separate CC file. Percentages are of the frame height, and 1 to 2% either way is fine.
+
+### Ultra wide shot
+![Ultra wide shot, pastel](https://mudigundam.github.io/video-review-guide/ref-ultra-wide-v3.jpg)
+
+- Head space: 32%
+- Presenter height: 22.5%
+- Feet: 54% down from the top
+- Position: centred on the platform
+
+### Wide shot
+![Wide shot, pastel](https://mudigundam.github.io/video-review-guide/ref-wide-v3.jpg)
+
+- Head space: 26%
+- Presenter height: 44%
+- Feet: 70% down from the top
+- Position: centred on the platform
+
+### Mid shot
+![Mid shot, pastel](https://mudigundam.github.io/video-review-guide/ref-mid-v3.jpg)
+
+- Head space: 9 to 10%
+- Presenter: hip up, cut by the bottom of the frame
+- Position: centred
+- Mid long shot: 10% head space
+
+### Drop shadow (pastel)
+![Drop shadow, pastel](https://mudigundam.github.io/video-review-guide/shadow-v3.jpg)
+
+There is one drop shadow. Use the same one in ultra wide and wide shots. It is soft and faint, spreads to both sides at foot level and fades out.
+- Layer: a copy of the presenter layer, placed below him and centred at his feet
+- Scale: same width as the presenter, height squashed to 8% of his
+- Colour: Color Overlay layer style, black, 100%
+- Layer opacity: 30%
+- Fast Box Blur: radius 20, iterations 41, horizontal and vertical
+- Edge: Simple Choker 2.3, Channel Blur alpha 1
+
+## Rules for the pastel template only
+- Numbers, fractions and free text use Baloo 2 Bold. With bevel and drop shadow, inside the paragraph box.
+- Question and answer boxes use Lato for the numbers too. Not Baloo 2.
+- Set the box base to 90% opacity.
+- Keep normal text white. Yellow is only for highlights. On a yellow box, text is black.
+- Use small arrows only on boxes about half the frame wide or more. Never on a question box. Place them slightly above the centre of the outer stroke.
+- Letters scale up one by one with a small bounce. From 0 to 100%. 0.03 s apart in headings, 0.004 s in body text.
+- Definition text comes in quickly at 40%. Then it fills to 100% from left to right.
+
+## Boxes (pastel)
+### Paragraph box
+For fractions, equations, free text and longer text. The heading sits in the centre of the top edge, with small arrows on both sides if the box is about half the frame wide or more.
+![Paragraph box, pastel](https://mudigundam.github.io/video-review-guide/box-paragraph.png)
+
+### Definition box
+For a term and its meaning. The heading sits on the top left edge of the definition.
+![Definition box, pastel](https://mudigundam.github.io/video-review-guide/box-definition.png)
+
+### Single line text box
+For a heading, a keyword or one statement. Bright blue.
+![Single line text box, pastel](https://mudigundam.github.io/video-review-guide/box-single.png)
+
+### Label box
+The call-out box. A small circle sits on the object, and a line joins it to the box with the name. Also for an extra value beside an equation. Bright blue.
+![Label box, pastel](https://mudigundam.github.io/video-review-guide/box-label.png)
+
+## Text and colours (pastel)
+Font, size, tracking:
+- Heading and single line text: Lato Black, 60 px, 20
+- Label: Lato Black, 60 px, 0
+- Definition and paragraph text: Lato Bold, 50 px, 20
+- Free text, words: Baloo 2 Bold, 100 px, 0
+- Free text, numbers: Baloo 2 Bold, 50 or 75 px, 100
+
+Text in boxes: drop shadow 30%, inner shadow 63%, outer glow 54%, bevel size 3, and a 1 px dark blue stroke at 54%.
+Free text: drop shadow 30% at distance 3 with no blur, plus a bevel. Flat text means the effect is missing.
+
+Colours: #FDE951, #57FD84, #3D3D3D, #5F4AD0, #FD4C73, #FFFFFF, #862D69
+
+# Part 3: Green template
+
+Green studio with pi, phi and gold numbers. Cream and dark boxes with gold frames. Use this part together with the general rules.
+
+## Reference shots (green)
+Use the frames to check that the shot looks the same. The CC itself comes from the separate CC file. Percentages are of the frame height, and 1 to 2% either way is fine.
+
+### Ultra wide shot
+![Ultra wide shot, green](https://mudigundam.github.io/video-review-guide/ref-green-ultra-wide.jpg)
+
+- Head space: 39 to 41%
+- Presenter height: 37%
+- Feet: 76% down from the top
+- Position: centred on the green circle
+
+### Wide shot
+![Wide shot, green](https://mudigundam.github.io/video-review-guide/ref-green-wide.jpg)
+
+- Head space: 16 to 18%
+- Presenter height: 72.5%
+- Feet: 88% down from the top
+- Position: centred on the green circle
+
+### Wide shot, content at the side
+![Wide shot, content at the side, green](https://mudigundam.github.io/video-review-guide/ref-green-side.jpg)
+
+- Head space: 16 to 18%
+- Presenter height: 72.5%
+- Position: he moves to one side with his circle, and the content takes the free side
+
+### Mid long shot
+![Mid long shot, green](https://mudigundam.github.io/video-review-guide/ref-green-mid-long.jpg)
+
+- Head space: 10%
+- Presenter: cut at the thighs
+- Position: centred, background slightly blurred
+
+### Mid shot
+![Mid shot, green](https://mudigundam.github.io/video-review-guide/ref-green-mid.jpg)
+
+- Head space: 7% in the template file, up to 10% is fine
+- Presenter: hip up, closer than mid long
+- Position: centred, background slightly blurred
+
+### Drop shadow (green)
+![Drop shadow, green](https://mudigundam.github.io/video-review-guide/green-shadow.jpg)
+
+The shadow is different from pastel. Two soft leg shapes fall forward from his shoes, across the green circle and onto the floor, and fade out.
+- Very faint, never a dark blob
+- Clearest in the wide shot, almost invisible in ultra wide
+
+## Rules for the green template only
+- All text uses Ubuntu, including numbers and free text. Never Lato or Baloo 2.
+- When he explains with the box in front of him, use the frosted paragraph box. Equations and fractions in front of him go here. He stays softly visible through the glass.
+- When the content is on his left or right, use the solid paragraph box.
+- Text colour follows the box. Dark text on cream boxes, white text on dark and frosted boxes, cream headings on dark heading bars.
+- Key words in a definition are bold with a cyan or green marker behind them. The marker comes in as the text fills.
+- Letters fade in one by one from left to right. No scaling and no bounce. That is the pastel style.
+- Keep the gold corners, side bars and light sweep on the boxes. No small arrows. Those belong to pastel.
+
+## Boxes (green)
+### Paragraph box, frosted
+For equations, fractions and points shown in front of him.
+![Paragraph box, frosted, green](https://mudigundam.github.io/video-review-guide/green-frostlive-still.webp)
+
+### Paragraph box, solid
+For content on his left or right. The heading bar runs along the top.
+![Paragraph box, solid, green](https://mudigundam.github.io/video-review-guide/green-paragraph-still.webp)
+
+### Definition box
+For a term and its meaning. The dark heading sits on the top left of the cream definition.
+![Definition box, green](https://mudigundam.github.io/video-review-guide/green-definition-still.webp)
+
+### Full screen box
+For long text that needs the whole frame. The heading sits in the centre of the top edge.
+![Full screen box, green](https://mudigundam.github.io/video-review-guide/green-full-still.webp)
+
+### Single line text box
+For a heading, a keyword or one statement.
+![Single line text box, green](https://mudigundam.github.io/video-review-guide/green-single-still.webp)
+
+### Label box
+The call-out box. A small square sits on the object, and a line joins it to the box with the name.
+![Label box, green](https://mudigundam.github.io/video-review-guide/green-label-still.webp)
+
+### Image box, square
+For a picture with its caption below.
+![Image box, square, green](https://mudigundam.github.io/video-review-guide/green-image-still.webp)
+
+### Image box, round
+The same, for a round picture.
+![Image box, round, green](https://mudigundam.github.io/video-review-guide/green-circle-still.webp)
+
+### Number line
+On a frosted panel in front of him. The numbers fade in from the middle outwards.
+![Number line, green](https://mudigundam.github.io/video-review-guide/green-numline-still.webp)
+
+### Free text
+Ubuntu Bold in the palette colours, without a box.
+![Free text, green](https://mudigundam.github.io/video-review-guide/green-free-still.webp)
+
+## Text and colours (green)
+Font, size, tracking:
+- Definition and full screen heading: Ubuntu Bold, 60 px, 0
+- Paragraph box heading: Ubuntu Bold, 50 px, 0
+- Paragraph, definition and full screen text: Ubuntu Regular, 50 px, 0
+- Single line text, label and image caption: Ubuntu Regular, 50 px, 0
+- Free text, words: Ubuntu Bold, 100 px, 0
+- Free text, numbers: Ubuntu Bold, 50 or 75 px, 100
+
+Text colours: #143448 on definition and full screen boxes, #393535 on single line and label boxes, #FFFFFF on paragraph boxes, #FFEFBD on dark headings.
+Text in boxes: drop shadow 30%, distance 1, size 1. Definition and full screen text has no shadow.
+Free text: drop shadow 30% with no blur, distance 5 (3 on the 50 px numbers), plus a bevel of size 3 to 4.
+
+Colours: #FFE72E, #FE98FF, #00DBFE, #FF8259, #59FF88, #FFFFFF
+
+# Other templates: head space only
+Ultra wide, wide, mid long, mid. For boxes, fonts and shots, follow the general rules and that template's own file.
+- Blue studio: 40%, 14 to 16%, 10%, 10%
+- Geometry (grey): Not set, 23%, 10%, 10%
+- Data science: 28%, 16%, 6%, 6%
