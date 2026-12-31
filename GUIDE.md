@@ -46,7 +46,8 @@ Boxes, fonts, spacing and shots must match the template.
 
 ### Boxes and text
 - Identify the template of every scene. One file can mix pastel, green and others. Never carry one template's fonts or boxes into another.
-- Put fractions, equations and free text in the paragraph box. There is no separate equation box. Numbers and fractions use the free text font and effects: Baloo 2 Bold with bevel and drop shadow. Keep one size inside a box.
+- Put fractions, equations and free text in the paragraph box. There is no separate equation box. Numbers and fractions use the free text font and effects: Baloo 2 Bold with bevel and drop shadow. Question and answer boxes are different, see the next rule. Keep one size inside a box.
+- In a question or answer box, numbers use the same font as the letters. Lato in the pastel template, not Baloo 2. Single space around the numbers. No space inside a mixed number.
 - Set the box base to 90% opacity.
 - Bring a term with its meaning as a definition box. The heading sits on the top left of the definition, not in its own centred box.
 - Use the template's font and size, with text scale at 100%. Include the bevel and drop shadow.
@@ -81,7 +82,6 @@ What is said and shown must match the original video.
 - Use British and Indian spelling. Factorise, colour, centre, even if the original has the American spelling.
 
 ### Numbers and fractions
-- Numbers inside a question or answer use the same font as its letters. Single space around them. No space inside a mixed number.
 - Stack fractions. One over five, never 1/5 with a slash.
 
 ### Voiceover
