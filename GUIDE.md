@@ -25,6 +25,7 @@ The rule is the same everywhere. The exact font, size, colour and box come from 
 
 ### Presenter in the shot
 - Match presenter scale, position, CC and drop shadow to the reference screenshots. The screenshot decides, not a number. Check each one separately in every ultra wide and wide shot. The shadow is soft and faint, not a dark blob under the shoes.
+- Blur the background only in the mid shot. Match the blur in that template's mid shot. Wide and ultra wide backgrounds stay sharp.
 - Stand him mid centre by default. In wide shots he is exactly in the centre of the platform and stays until the scene ends.
 
 ## Position and spacing
@@ -152,23 +153,26 @@ Check the whole video once for each line.
 Pastel sky, lilac hills and a round platform. Purple and bright blue boxes. Use this part together with the general rules.
 
 ## Reference shots (pastel)
-Match these screenshots: the presenter's size and position, the space above his head, the drop shadow and the CC. Place the screenshot over your frame to compare. The CC itself comes from the separate CC file.
+Match these screenshots: the presenter's size and position, the space above his head, the drop shadow, the background blur and the CC. Place the screenshot over your frame to compare. The CC itself comes from the separate CC file.
 
 ### Ultra wide shot
 ![Ultra wide shot, pastel](https://mudigundam.github.io/video-review-guide/ref-ultra-wide-v3.jpg)
 
 - Position: centred on the platform
+- Background: sharp, no blur
 
 ### Wide shot
 ![Wide shot, pastel](https://mudigundam.github.io/video-review-guide/ref-wide-v3.jpg)
 
 - Position: centred on the platform
+- Background: sharp, no blur
 
 ### Mid shot
 ![Mid shot, pastel](https://mudigundam.github.io/video-review-guide/ref-mid-v3.jpg)
 
 - Presenter: hip up, cut by the bottom of the frame
 - Position: centred
+- Background: Gaussian Blur 20
 
 ### Drop shadow (pastel)
 ![Drop shadow, pastel](https://mudigundam.github.io/video-review-guide/shadow-v3.jpg)
@@ -225,41 +229,37 @@ Colours: #FDE951, #57FD84, #3D3D3D, #5F4AD0, #FD4C73, #FFFFFF, #862D69
 Green studio with pi, phi and gold numbers. Cream and dark boxes with gold frames. Use this part together with the general rules.
 
 ## Reference shots (green)
-Match these screenshots: the presenter's size and position, the space above his head, the drop shadow and the CC. Place the screenshot over your frame to compare. The CC itself comes from the separate CC file.
+Match these screenshots: the presenter's size and position, the space above his head, the drop shadow, the background blur and the CC. Place the screenshot over your frame to compare. The CC itself comes from the separate CC file.
 
 ### Ultra wide shot
-![Ultra wide shot, green](https://mudigundam.github.io/video-review-guide/ref-green-ultra-wide.jpg)
+![Ultra wide shot, green](https://mudigundam.github.io/video-review-guide/ref-green-ultra-wide-v2.jpg)
 
 - Position: centred on the green circle
+- Background: sharp, no blur
 
 ### Wide shot
-![Wide shot, green](https://mudigundam.github.io/video-review-guide/ref-green-wide.jpg)
+![Wide shot, green](https://mudigundam.github.io/video-review-guide/ref-green-wide-v2.jpg)
 
 - Position: centred on the green circle
-
-### Wide shot, content at the side
-![Wide shot, content at the side, green](https://mudigundam.github.io/video-review-guide/ref-green-side.jpg)
-
-- Position: he moves to one side with his circle, and the content takes the free side
-
-### Mid long shot
-![Mid long shot, green](https://mudigundam.github.io/video-review-guide/ref-green-mid-long.jpg)
-
-- Presenter: cut at the thighs
-- Position: centred, background slightly blurred
+- Background: sharp, no blur
 
 ### Mid shot
-![Mid shot, green](https://mudigundam.github.io/video-review-guide/ref-green-mid.jpg)
+![Mid shot, green](https://mudigundam.github.io/video-review-guide/ref-green-mid-v2.jpg)
 
-- Presenter: hip up, closer than mid long
-- Position: centred, background slightly blurred
+- Presenter: hip up, same scale as the pastel mid shot
+- Position: centred
+- Background: Gaussian Blur 20
 
 ### Drop shadow (green)
-![Drop shadow, green](https://mudigundam.github.io/video-review-guide/green-shadow.jpg)
+![Drop shadow, green](https://mudigundam.github.io/video-review-guide/green-shadow-v2.jpg)
 
-The shadow is different from pastel. Two soft leg shapes fall forward from his shoes, across the green circle and onto the floor, and fade out.
-- Very faint, never a dark blob
-- Clearest in the wide shot, almost invisible in ultra wide
+The same drop shadow as the pastel template. Use it in ultra wide and wide shots. It is soft and faint, spreads to both sides at foot level and fades out.
+- Layer: a copy of the presenter layer, placed below him and centred at his feet
+- Scale: same width as the presenter, height squashed to 8% of his
+- Colour: Color Overlay layer style, black, 100%
+- Layer opacity: 30%
+- Fast Box Blur: radius 20, iterations 41, horizontal and vertical
+- Edge: Simple Choker 2.3, Channel Blur alpha 1
 
 ## Rules for the green template only
 - All text uses Ubuntu, including numbers and free text. Never Lato or Baloo 2.
@@ -273,7 +273,7 @@ The shadow is different from pastel. Two soft leg shapes fall forward from his s
 ## Boxes (green)
 ### Paragraph box, frosted
 For equations, fractions and points shown in front of him.
-![Paragraph box, frosted, green](https://mudigundam.github.io/video-review-guide/green-frostlive-still.webp)
+![Paragraph box, frosted, green](https://mudigundam.github.io/video-review-guide/green-frostlive-v2-still.webp)
 
 ### Paragraph box, solid
 For content on his left or right. The heading bar runs along the top.
@@ -305,7 +305,7 @@ The same, for a round picture.
 
 ### Number line
 On a frosted panel in front of him. The numbers fade in from the middle outwards.
-![Number line, green](https://mudigundam.github.io/video-review-guide/green-numline-still.webp)
+![Number line, green](https://mudigundam.github.io/video-review-guide/green-numline-v2-still.webp)
 
 ### Free text
 Ubuntu Bold in the palette colours, without a box.
@@ -331,23 +331,24 @@ Colours: #FFE72E, #FE98FF, #00DBFE, #FF8259, #59FF88, #FFFFFF
 Purple studio with coral details, a triangle desk and a big screen. Use this part together with the general rules.
 
 ## Reference shots (triangle)
-These are the CC reference and the presenter scale and position reference. Match all three to the screenshots. The thin lines are the title-safe guides, not part of the design.
+These are the CC reference and the presenter scale and position reference. Match all three, and the background blur, to the screenshots. The thin lines are the title-safe guides, not part of the design.
 
 ### Ultra wide shot
-![Ultra wide shot, triangle](https://mudigundam.github.io/video-review-guide/ref-triangle-ultra-wide.jpg)
+![Ultra wide shot, triangle](https://mudigundam.github.io/video-review-guide/ref-triangle-ultra-wide-v2.jpg)
 
 - Position: behind the desk, on the left of the big screen
 
 ### Wide shot
-![Wide shot, triangle](https://mudigundam.github.io/video-review-guide/ref-triangle-wide.jpg)
+![Wide shot, triangle](https://mudigundam.github.io/video-review-guide/ref-triangle-wide-v2.jpg)
 
 - Position: behind the desk on the left, with the big screen on the right
 
 ### Mid shot
-![Mid shot, triangle](https://mudigundam.github.io/video-review-guide/ref-triangle-mid.jpg)
+![Mid shot, triangle](https://mudigundam.github.io/video-review-guide/ref-triangle-mid-v2.jpg)
 
 - Presenter: cut by the desk
 - Position: centred behind the desk
+- Background: blurred, match the screenshot
 
 ## Still to come
 The rules, boxes, fonts and colours for this template will be added later. Until then, follow the general rules and the template's own After Effects file.
