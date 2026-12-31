@@ -24,7 +24,7 @@ The rule is the same everywhere. The exact font, size, colour and box come from 
 - Bring text in letter by letter, as in the template. The whole line must not fade or scale up together. Definition text shows faintly first, then fills from left to right.
 
 ### Presenter in the shot
-- Match presenter scale, CC and drop shadow to the reference shots. Check all three separately in every ultra wide and wide shot. The shadow is soft and faint, not a dark blob under the shoes.
+- Match presenter scale, position, CC and drop shadow to the reference screenshots. The screenshot decides, not a number. Check each one separately in every ultra wide and wide shot. The shadow is soft and faint, not a dark blob under the shoes.
 - Stand him mid centre by default. In wide shots he is exactly in the centre of the platform and stays until the scene ends.
 
 ## Position and spacing
@@ -152,31 +152,23 @@ Check the whole video once for each line.
 Pastel sky, lilac hills and a round platform. Purple and bright blue boxes. Use this part together with the general rules.
 
 ## Reference shots (pastel)
-Use the frames to check that the shot looks the same. The CC itself comes from the separate CC file. Percentages are of the frame height, and 1 to 2% either way is fine.
+Match these screenshots: the presenter's size and position, the space above his head, the drop shadow and the CC. Place the screenshot over your frame to compare. The CC itself comes from the separate CC file.
 
 ### Ultra wide shot
 ![Ultra wide shot, pastel](https://mudigundam.github.io/video-review-guide/ref-ultra-wide-v3.jpg)
 
-- Head space: 32%
-- Presenter height: 22.5%
-- Feet: 54% down from the top
 - Position: centred on the platform
 
 ### Wide shot
 ![Wide shot, pastel](https://mudigundam.github.io/video-review-guide/ref-wide-v3.jpg)
 
-- Head space: 26%
-- Presenter height: 44%
-- Feet: 70% down from the top
 - Position: centred on the platform
 
 ### Mid shot
 ![Mid shot, pastel](https://mudigundam.github.io/video-review-guide/ref-mid-v3.jpg)
 
-- Head space: 9 to 10%
 - Presenter: hip up, cut by the bottom of the frame
 - Position: centred
-- Mid long shot: 10% head space
 
 ### Drop shadow (pastel)
 ![Drop shadow, pastel](https://mudigundam.github.io/video-review-guide/shadow-v3.jpg)
@@ -233,42 +225,32 @@ Colours: #FDE951, #57FD84, #3D3D3D, #5F4AD0, #FD4C73, #FFFFFF, #862D69
 Green studio with pi, phi and gold numbers. Cream and dark boxes with gold frames. Use this part together with the general rules.
 
 ## Reference shots (green)
-Use the frames to check that the shot looks the same. The CC itself comes from the separate CC file. Percentages are of the frame height, and 1 to 2% either way is fine.
+Match these screenshots: the presenter's size and position, the space above his head, the drop shadow and the CC. Place the screenshot over your frame to compare. The CC itself comes from the separate CC file.
 
 ### Ultra wide shot
 ![Ultra wide shot, green](https://mudigundam.github.io/video-review-guide/ref-green-ultra-wide.jpg)
 
-- Head space: 39 to 41%
-- Presenter height: 37%
-- Feet: 76% down from the top
 - Position: centred on the green circle
 
 ### Wide shot
 ![Wide shot, green](https://mudigundam.github.io/video-review-guide/ref-green-wide.jpg)
 
-- Head space: 16 to 18%
-- Presenter height: 72.5%
-- Feet: 88% down from the top
 - Position: centred on the green circle
 
 ### Wide shot, content at the side
 ![Wide shot, content at the side, green](https://mudigundam.github.io/video-review-guide/ref-green-side.jpg)
 
-- Head space: 16 to 18%
-- Presenter height: 72.5%
 - Position: he moves to one side with his circle, and the content takes the free side
 
 ### Mid long shot
 ![Mid long shot, green](https://mudigundam.github.io/video-review-guide/ref-green-mid-long.jpg)
 
-- Head space: 10%
 - Presenter: cut at the thighs
 - Position: centred, background slightly blurred
 
 ### Mid shot
 ![Mid shot, green](https://mudigundam.github.io/video-review-guide/ref-green-mid.jpg)
 
-- Head space: 7% in the template file, up to 10% is fine
 - Presenter: hip up, closer than mid long
 - Position: centred, background slightly blurred
 
@@ -344,8 +326,5 @@ Free text: drop shadow 30% with no blur, distance 5 (3 on the 50 px numbers), pl
 
 Colours: #FFE72E, #FE98FF, #00DBFE, #FF8259, #59FF88, #FFFFFF
 
-# Other templates: head space only
-Ultra wide, wide, mid long, mid. For boxes, fonts and shots, follow the general rules and that template's own file.
-- Blue studio: 40%, 14 to 16%, 10%, 10%
-- Geometry (grey): Not set, 23%, 10%, 10%
-- Data science: 28%, 16%, 6%, 6%
+# Other templates
+Blue studio, geometry and data science are not in this guide yet. Follow the general rules and that template's own After Effects file.
