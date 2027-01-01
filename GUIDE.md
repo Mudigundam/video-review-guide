@@ -186,9 +186,9 @@ There is one drop shadow. Use the same one in ultra wide and wide shots. It is s
 - Edge: Simple Choker 2.3, Channel Blur alpha 1
 
 ## Rules for the pastel template only
+- Very important: the base layer of the calculation or equation box is always at 90% opacity. Set it on the base layer inside the comp ("Definition Main Base"), so the presenter shows through slightly when the box comes over him. Change only the base layer, never the whole box, the text or the outline. The other pastel boxes use the same 90% base.
 - Numbers, fractions and free text use Baloo 2 Bold. With bevel and drop shadow, inside the paragraph box.
 - Question and answer boxes use Lato for the numbers too. Not Baloo 2.
-- Set the box base to 90% opacity.
 - Keep normal text white. Yellow is only for highlights. On a yellow box, text is black.
 - Show the six small triangles on a fraction or calculation box only when it is 1/3 of the frame wide or more. Three at each top corner, pointing outwards. They appear when the box grows to 1/3 of the frame width (640 px of 1920) and disappear when it shrinks below that.
 - On a box with a heading, use the small triangles only if it is about half the frame wide or more. Never on a question box. Place them slightly above the centre of the outer stroke.
@@ -201,12 +201,8 @@ For free text and longer text. The heading sits in the centre of the top edge, w
 ![Paragraph box, pastel](https://mudigundam.github.io/video-review-guide/box-paragraph.png)
 
 ### Calculation or equation box
-The paragraph box without a heading, for fractions, equations and calculations. Under 1/3 of the frame wide, so no triangles. Numbers in Baloo 2 Bold, + − × ÷ in Times New Roman, = in Mathematical Pi LT Std, no faux bold. Bevel and drop shadow, and equal padding on all four sides.
-![Calculation or equation box, pastel](https://mudigundam.github.io/video-review-guide/box-equation-v2.png)
-
-### Calculation or equation box, 1/3 wide or more
-The same box once it is 1/3 of the frame wide or more. Three small triangles appear at each top corner, pointing outwards. They disappear when the box shrinks below 1/3.
-![Calculation or equation box, 1/3 wide or more, pastel](https://mudigundam.github.io/video-review-guide/box-equation-wide.png)
+**The base layer inside the comp is always at 90% opacity.** This is the paragraph box without a heading, for fractions, equations and calculations. Top: under 1/3 of the frame wide, no triangles. Below it: 1/3 wide or more, with three small triangles at each top corner, pointing outwards. Numbers in Baloo 2 Bold, + − × ÷ in Times New Roman, = in Mathematical Pi LT Std, no faux bold. Bevel and drop shadow, and equal padding on all four sides.
+![Calculation or equation box, pastel](https://mudigundam.github.io/video-review-guide/box-equation-both.png)
 
 ### Definition box
 For a term and its meaning. The heading sits on the top left edge of the definition.
