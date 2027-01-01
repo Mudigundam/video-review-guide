@@ -189,7 +189,7 @@ There is one drop shadow. Use the same one in ultra wide and wide shots. It is s
 
 ## Rules for the pastel template only
 - Very important: the base layer of the calculation or equation box is always at 90% opacity. Set it on the base layer inside the comp ("Definition Main Base"), so the presenter shows through slightly when the box comes over him. Change only the base layer, never the whole box, the text or the outline. The other pastel boxes use the same 90% base.
-- Numbers, fractions and free text use Baloo 2 Bold. With bevel and drop shadow, inside the paragraph box.
+- Numbers, fractions and free text use Baloo 2 Bold. With bevel and drop shadow. Numbers and fractions go inside the paragraph box. Free text can also use the frosted paragraph box.
 - Question and answer boxes use Lato for the numbers too. Not Baloo 2.
 - Keep normal text white. Yellow is only for highlights. On a yellow box, text is black.
 - Show the six small triangles on a fraction or calculation box only when it is 1/3 of the frame wide or more. Three at each top corner, pointing outwards. They appear when the box grows to 1/3 of the frame width (640 px of 1920) and disappear when it shrinks below that.
@@ -223,8 +223,12 @@ For a picture with its name below. Square picture in a bright blue frame, with t
 ![Image revealer, pastel](https://mudigundam.github.io/video-review-guide/box-image.png)
 
 ### Free text
-Baloo 2 Bold in the palette colours, with bevel and drop shadow. When it needs a box, use the paragraph box.
+Baloo 2 Bold in the palette colours, with bevel and drop shadow. When it needs a box, use the paragraph box or the frosted paragraph box.
 ![Free text, pastel](https://mudigundam.github.io/video-review-guide/pastel-free-still.webp)
+
+### Frosted paragraph box
+Only for free text. Clear glass with a soft lilac tint that blurs whatever is behind it. The box opens first, then the free text comes in on top. Change its size, tint and blur from the "CTRL+MOVE" layer. Fractions and equations stay in the calculation or equation box.
+![Frosted paragraph box, pastel](https://mudigundam.github.io/video-review-guide/pastel-frosted-still.webp)
 
 ## Text and colours (pastel)
 Font, size, tracking:
