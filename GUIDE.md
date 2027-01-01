@@ -1,8 +1,8 @@
 # Video review guide
 
-Last updated 31 December 2026. Take care of every point during the lineup.
+Last updated 1 January 2027. Take care of every point during the lineup.
 
-The original video decides the content and its order. This guide decides position, spacing, boxes, fonts and highlights, even where the original does it differently.
+The original video decides the content and its order. This guide decides position, spacing, template elements, fonts and highlights, even where the original does it differently.
 
 The general rules apply to every video. Each template part applies only to scenes in that template.
 
@@ -11,11 +11,11 @@ The general rules apply to every video. Each template part applies only to scene
 Layout: the box sits at shirt centre with equal gaps above and below (top of the collar to the box = the box to the frame bottom), nothing goes above his head level, and the area below the inner title safe stays clear for subtitles.
 
 ## Matching the template
-The rule is the same everywhere. The exact font, size, colour and box come from that template's part.
+The rule is the same everywhere. The exact font, size, colour and template element come from that template's part.
 
-### Boxes and text
-- Identify the template of every scene first. One file can mix pastel, green and others. Never carry one template's fonts, boxes or colours into another.
-- Use the template's own boxes. Fractions, equations and free text go in the paragraph box. There is no separate equation box. Keep one size inside a box.
+### Template elements and text
+- Identify the template of every scene first. One file can mix pastel, green and others. Never carry one template's elements, fonts or colours into another.
+- Use the template elements. The paragraph box, definition box, label box and the others in the template's own file. Never draw your own. Fractions, equations and calculations go in the calculation or equation box, which is the paragraph box itself (the frosted one in green). Keep one size inside a box.
 - Bring a term with its meaning as a definition box. The heading sits on the top left of the definition, not in its own centred box.
 - Label an object with the label box. It is the call-out box: a small marker on the object, a line, then the box with the name.
 - Use the template's font and size, with text scale at 100%. Include the bevel and drop shadow.
@@ -150,7 +150,7 @@ Check the whole video once for each line.
 
 # Pastel template
 
-Pastel sky, lilac hills and a round platform. Purple and bright blue boxes. Use this part together with the general rules.
+Pastel sky, lilac hills and a round platform. Purple and bright blue template elements. Use this part together with the general rules.
 
 ## Reference shots (pastel)
 Match these screenshots: the presenter's size and position, the space above his head, the drop shadow, the background blur and the CC. Place the screenshot over your frame to compare. The CC itself comes from the separate CC file.
@@ -194,10 +194,14 @@ There is one drop shadow. Use the same one in ultra wide and wide shots. It is s
 - Letters scale up one by one with a small bounce. From 0 to 100%. 0.03 s apart in headings, 0.004 s in body text.
 - Definition text comes in quickly at 40%. Then it fills to 100% from left to right.
 
-## Boxes (pastel)
+## Template elements (pastel)
 ### Paragraph box
-For fractions, equations, free text and longer text. The heading sits in the centre of the top edge, with small arrows on both sides if the box is about half the frame wide or more.
+For free text and longer text. The heading sits in the centre of the top edge, with small arrows on both sides if the box is about half the frame wide or more.
 ![Paragraph box, pastel](https://mudigundam.github.io/video-review-guide/box-paragraph.png)
+
+### Calculation or equation box
+The paragraph box without a heading or arrows, for fractions, equations and calculations. Baloo 2 Bold numbers with bevel and drop shadow, and equal padding on all four sides.
+![Calculation or equation box, pastel](https://mudigundam.github.io/video-review-guide/box-equation.png)
 
 ### Definition box
 For a term and its meaning. The heading sits on the top left edge of the definition.
@@ -226,7 +230,7 @@ Colours: #FDE951, #57FD84, #3D3D3D, #5F4AD0, #FD4C73, #FFFFFF, #862D69
 
 # Green template
 
-Green studio with pi, phi and gold numbers. Cream and dark boxes with gold frames. Use this part together with the general rules.
+Green studio with pi, phi and gold numbers. Cream and dark template elements with gold frames. Use this part together with the general rules.
 
 ## Reference shots (green)
 Match these screenshots: the presenter's size and position, the space above his head, the drop shadow, the background blur and the CC. Place the screenshot over your frame to compare. The CC itself comes from the separate CC file.
@@ -263,17 +267,21 @@ The same drop shadow as the pastel template. Use it in ultra wide and wide shots
 
 ## Rules for the green template only
 - All text uses Ubuntu, including numbers and free text. Never Lato or Baloo 2.
-- When he explains with the box in front of him, use the frosted paragraph box. Equations and fractions in front of him go here. He stays softly visible through the glass.
+- When he explains with the box in front of him, use the frosted paragraph box. Fractions, equations and calculations always go here. He stays softly visible through the glass.
 - When the content is on his left or right, use the solid paragraph box.
 - Text colour follows the box. Dark text on cream boxes, white text on dark and frosted boxes, cream headings on dark heading bars.
 - Key words in a definition are bold with a cyan or green marker behind them. The marker comes in as the text fills.
 - Letters fade in one by one from left to right. No scaling and no bounce. That is the pastel style.
 - Keep the gold corners, side bars and light sweep on the boxes. No small arrows. Those belong to pastel.
 
-## Boxes (green)
+## Template elements (green)
 ### Paragraph box, frosted
-For equations, fractions and points shown in front of him.
+For points shown in front of him.
 ![Paragraph box, frosted, green](https://mudigundam.github.io/video-review-guide/green-frostlive-v2-still.webp)
+
+### Calculation or equation box
+The frosted paragraph box, for fractions, equations and calculations. White Ubuntu Bold numbers, and equal padding on all four sides.
+![Calculation or equation box, green](https://mudigundam.github.io/video-review-guide/green-equation-still.webp)
 
 ### Paragraph box, solid
 For content on his left or right. The heading bar runs along the top.
@@ -351,7 +359,7 @@ These are the CC reference and the presenter scale and position reference. Match
 - Background: blurred, match the screenshot
 
 ## Still to come
-The rules, boxes, fonts and colours for this template will be added later. Until then, follow the general rules and the template's own After Effects file.
+The rules, template elements, fonts and colours for this template will be added later. Until then, follow the general rules and the template's own After Effects file.
 
 # Other templates
 Blue studio, geometry and data science are not in this guide yet. Follow the general rules and that template's own After Effects file.
