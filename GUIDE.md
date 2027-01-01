@@ -220,6 +220,10 @@ For a heading, a keyword or one statement. Bright blue.
 The call-out box. A small circle sits on the object, and a line joins it to the box with the name. Also for an extra value beside an equation. Bright blue.
 ![Label box, pastel](https://mudigundam.github.io/video-review-guide/box-label.png)
 
+### Free text
+Baloo 2 Bold in the palette colours, with bevel and drop shadow. When it needs a box, use the paragraph box.
+![Free text, pastel](https://mudigundam.github.io/video-review-guide/pastel-free-still.webp)
+
 ## Text and colours (pastel)
 Font, size, tracking:
 - Heading and single line text: Lato Black, 60 px, 20
