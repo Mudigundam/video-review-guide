@@ -190,18 +190,23 @@ There is one drop shadow. Use the same one in ultra wide and wide shots. It is s
 - Question and answer boxes use Lato for the numbers too. Not Baloo 2.
 - Set the box base to 90% opacity.
 - Keep normal text white. Yellow is only for highlights. On a yellow box, text is black.
-- Use small arrows only on boxes about half the frame wide or more. Never on a question box. Place them slightly above the centre of the outer stroke.
+- Show the six small triangles on a fraction or calculation box only when it is 1/3 of the frame wide or more. Three at each top corner, pointing outwards. They appear when the box grows to 1/3 of the frame width (640 px of 1920) and disappear when it shrinks below that.
+- On a box with a heading, use the small triangles only if it is about half the frame wide or more. Never on a question box. Place them slightly above the centre of the outer stroke.
 - Letters scale up one by one with a small bounce. From 0 to 100%. 0.03 s apart in headings, 0.004 s in body text.
 - Definition text comes in quickly at 40%. Then it fills to 100% from left to right.
 
 ## Template elements (pastel)
 ### Paragraph box
-For free text and longer text. The heading sits in the centre of the top edge, with small arrows on both sides if the box is about half the frame wide or more.
+For free text and longer text. The heading sits in the centre of the top edge, with small triangles on both sides if the box is about half the frame wide or more.
 ![Paragraph box, pastel](https://mudigundam.github.io/video-review-guide/box-paragraph.png)
 
 ### Calculation or equation box
-The paragraph box without a heading or arrows, for fractions, equations and calculations. Numbers in Baloo 2 Bold, + in Times New Roman, = in Mathematical Pi LT Std, no faux bold. Bevel and drop shadow, and equal padding on all four sides.
+The paragraph box without a heading, for fractions, equations and calculations. Under 1/3 of the frame wide, so no triangles. Numbers in Baloo 2 Bold, + − × ÷ in Times New Roman, = in Mathematical Pi LT Std, no faux bold. Bevel and drop shadow, and equal padding on all four sides.
 ![Calculation or equation box, pastel](https://mudigundam.github.io/video-review-guide/box-equation-v2.png)
+
+### Calculation or equation box, 1/3 wide or more
+The same box once it is 1/3 of the frame wide or more. Three small triangles appear at each top corner, pointing outwards. They disappear when the box shrinks below 1/3.
+![Calculation or equation box, 1/3 wide or more, pastel](https://mudigundam.github.io/video-review-guide/box-equation-wide.png)
 
 ### Definition box
 For a term and its meaning. The heading sits on the top left edge of the definition.
@@ -274,7 +279,7 @@ The same drop shadow as the pastel template. Use it in ultra wide and wide shots
 - Text colour follows the box. Dark text on cream boxes, white text on dark and frosted boxes, cream headings on dark heading bars.
 - Key words in a definition are bold with a cyan or green marker behind them. The marker comes in as the text fills.
 - Letters fade in one by one from left to right. No scaling and no bounce. That is the pastel style.
-- Keep the gold corners, side bars and light sweep on the boxes. No small arrows. Those belong to pastel.
+- Keep the gold corners, side bars and light sweep on the boxes. No small triangles. Those belong to pastel.
 
 ## Template elements (green)
 ### Paragraph box, frosted
