@@ -130,6 +130,8 @@ Check the whole video once for each line.
 - Every earlier review comment is fixed. Apply each "global" comment everywhere, not only at the marked time.
 
 ## Maths symbols
+There is no fixed size: a symbol always takes the size of the text it sits with. In a label box it uses the label text size, in free text the free text size, and so on.
+
 - + − × ÷: Times New Roman, no faux bold
 - = ≠ ≤ ≥, brackets, set symbols: Mathematical Pi LT Std
 - Variables: x, a, b: Bodoni MT Italic
@@ -227,8 +229,8 @@ Font, size, tracking:
 - Definition and paragraph text: Lato Bold, 50 px, 20
 - Free text, words: Baloo 2 Bold, 100 px, 0
 - Free text, numbers: Baloo 2 Bold, 50 or 75 px, 100
-- + − × ÷ in equations: Times New Roman, no faux bold, 75 px, 0
-- = in equations: Mathematical Pi LT Std, no faux bold, 75 px, 0
+- + − × ÷: Times New Roman, no faux bold, Same as the text beside it, –
+- =: Mathematical Pi LT Std, no faux bold, Same as the text beside it, –
 
 Text in boxes: drop shadow 30%, inner shadow 63%, outer glow 54%, bevel size 3, and a 1 px dark blue stroke at 54%.
 Free text: drop shadow 30% at distance 3 with no blur, plus a bevel. Flat text means the effect is missing.
@@ -334,8 +336,8 @@ Font, size, tracking:
 - Single line text, label and image caption: Ubuntu Regular, 50 px, 0
 - Free text, words: Ubuntu Bold, 100 px, 0
 - Free text, numbers: Ubuntu Bold, 50 or 75 px, 100
-- + − × ÷ in equations: Times New Roman, no faux bold, 75 px, 0
-- = in equations: Mathematical Pi LT Std, no faux bold, 75 px, 0
+- + − × ÷: Times New Roman, no faux bold, Same as the text beside it, –
+- =: Mathematical Pi LT Std, no faux bold, Same as the text beside it, –
 
 Text colours: #143448 on definition and full screen boxes, #393535 on single line and label boxes, #FFFFFF on paragraph boxes, #FFEFBD on dark headings.
 Text in boxes: drop shadow 30%, distance 1, size 1. Definition and full screen text has no shadow.
