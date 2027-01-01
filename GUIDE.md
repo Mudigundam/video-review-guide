@@ -218,13 +218,17 @@ For a heading, a keyword or one statement. Bright blue.
 The call-out box. A small circle sits on the object, and a line joins it to the box with the name. Also for an extra value beside an equation. Bright blue.
 ![Label box, pastel](https://mudigundam.github.io/video-review-guide/box-label.png)
 
+### Image revealer
+For a picture with its name below. Square picture in a bright blue frame, with the name in its own blue box. The frame opens first, then the name box comes out below it. Put your picture in the comp "Replace Image Here" and keep the frame as it is.
+![Image revealer, pastel](https://mudigundam.github.io/video-review-guide/box-image.png)
+
 ### Free text
 Baloo 2 Bold in the palette colours, with bevel and drop shadow. When it needs a box, use the paragraph box.
 ![Free text, pastel](https://mudigundam.github.io/video-review-guide/pastel-free-still.webp)
 
 ## Text and colours (pastel)
 Font, size, tracking:
-- Heading and single line text: Lato Black, 60 px, 20
+- Heading, single line text and image name: Lato Black, 60 px, 20
 - Label: Lato Black, 60 px, 0
 - Definition and paragraph text: Lato Bold, 50 px, 20
 - Free text, words: Baloo 2 Bold, 100 px, 0
