@@ -200,8 +200,8 @@ For free text and longer text. The heading sits in the centre of the top edge, w
 ![Paragraph box, pastel](https://mudigundam.github.io/video-review-guide/box-paragraph.png)
 
 ### Calculation or equation box
-The paragraph box without a heading or arrows, for fractions, equations and calculations. Baloo 2 Bold numbers with bevel and drop shadow, and equal padding on all four sides.
-![Calculation or equation box, pastel](https://mudigundam.github.io/video-review-guide/box-equation.png)
+The paragraph box without a heading or arrows, for fractions, equations and calculations. Numbers in Baloo 2 Bold, + in Times New Roman, = in Mathematical Pi LT Std, no faux bold. Bevel and drop shadow, and equal padding on all four sides.
+![Calculation or equation box, pastel](https://mudigundam.github.io/video-review-guide/box-equation-v2.png)
 
 ### Definition box
 For a term and its meaning. The heading sits on the top left edge of the definition.
@@ -222,13 +222,15 @@ Font, size, tracking:
 - Definition and paragraph text: Lato Bold, 50 px, 20
 - Free text, words: Baloo 2 Bold, 100 px, 0
 - Free text, numbers: Baloo 2 Bold, 50 or 75 px, 100
+- + − × ÷ in equations: Times New Roman, no faux bold, 75 px, 0
+- = in equations: Mathematical Pi LT Std, no faux bold, 75 px, 0
 
 Text in boxes: drop shadow 30%, inner shadow 63%, outer glow 54%, bevel size 3, and a 1 px dark blue stroke at 54%.
 Free text: drop shadow 30% at distance 3 with no blur, plus a bevel. Flat text means the effect is missing.
 
 Colours: #FDE951, #57FD84, #3D3D3D, #5F4AD0, #FD4C73, #FFFFFF, #862D69
 
-# Green template
+# Triangle World Green template
 
 Green studio with pi, phi and gold numbers. Cream and dark template elements with gold frames. Use this part together with the general rules.
 
@@ -277,11 +279,11 @@ The same drop shadow as the pastel template. Use it in ultra wide and wide shots
 ## Template elements (green)
 ### Paragraph box, frosted
 For points shown in front of him.
-![Paragraph box, frosted, green](https://mudigundam.github.io/video-review-guide/green-frostlive-v2-still.webp)
+![Paragraph box, frosted, green](https://mudigundam.github.io/video-review-guide/green-frostlive-v3-still.webp)
 
 ### Calculation or equation box
-The frosted paragraph box, for fractions, equations and calculations. White Ubuntu Bold numbers, and equal padding on all four sides.
-![Calculation or equation box, green](https://mudigundam.github.io/video-review-guide/green-equation-still.webp)
+The frosted paragraph box, for fractions, equations and calculations. White. Numbers in Ubuntu Bold, + in Times New Roman, = in Mathematical Pi LT Std, no faux bold. Equal padding on all four sides.
+![Calculation or equation box, green](https://mudigundam.github.io/video-review-guide/green-equation-v2-still.webp)
 
 ### Paragraph box, solid
 For content on his left or right. The heading bar runs along the top.
@@ -313,11 +315,11 @@ The same, for a round picture.
 
 ### Number line
 On a frosted panel in front of him. The numbers fade in from the middle outwards.
-![Number line, green](https://mudigundam.github.io/video-review-guide/green-numline-v2-still.webp)
+![Number line, green](https://mudigundam.github.io/video-review-guide/green-numline-v3-still.webp)
 
 ### Free text
 Ubuntu Bold in the palette colours, without a box.
-![Free text, green](https://mudigundam.github.io/video-review-guide/green-free-still.webp)
+![Free text, green](https://mudigundam.github.io/video-review-guide/green-free-v2-still.webp)
 
 ## Text and colours (green)
 Font, size, tracking:
@@ -327,6 +329,8 @@ Font, size, tracking:
 - Single line text, label and image caption: Ubuntu Regular, 50 px, 0
 - Free text, words: Ubuntu Bold, 100 px, 0
 - Free text, numbers: Ubuntu Bold, 50 or 75 px, 100
+- + − × ÷ in equations: Times New Roman, no faux bold, 75 px, 0
+- = in equations: Mathematical Pi LT Std, no faux bold, 75 px, 0
 
 Text colours: #143448 on definition and full screen boxes, #393535 on single line and label boxes, #FFFFFF on paragraph boxes, #FFEFBD on dark headings.
 Text in boxes: drop shadow 30%, distance 1, size 1. Definition and full screen text has no shadow.
